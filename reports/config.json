@@ -1,0 +1,27 @@
+{
+  "seed": 314159,
+  "stores": 50,
+  "products": 500,
+  "splits": {
+    "train": [
+      0,
+      730
+    ],
+    "validation": [
+      730,
+      912
+    ],
+    "test": [
+      912,
+      1095
+    ]
+  },
+  "worlds": [
+    "standard",
+    "generous",
+    "tight",
+    "delay",
+    "no_switch",
+    "high_switch"
+  ]
+}

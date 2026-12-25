@@ -1,0 +1,6 @@
+data/
+tiny/
+tiny_reports/
+__pycache__/
+.ruff_cache/
+.venv/

@@ -1,0 +1,98 @@
+[
+  {
+    "world": "standard",
+    "split": "validation",
+    "ridge_wape": 0.5014100352280091,
+    "model_wape": 0.5023279860823323,
+    "bias": -0.04514234858118399,
+    "weekly_sd_pp": 0.856497985163626
+  },
+  {
+    "world": "standard",
+    "split": "test",
+    "ridge_wape": 0.5385906237242821,
+    "model_wape": 0.5442768820928038,
+    "bias": 0.025072091356901794,
+    "weekly_sd_pp": 1.3223671227896223
+  },
+  {
+    "world": "generous",
+    "split": "validation",
+    "ridge_wape": 0.512759578960721,
+    "model_wape": 0.5124465451843073,
+    "bias": 0.007729043603957349,
+    "weekly_sd_pp": 0.9217493205864399
+  },
+  {
+    "world": "generous",
+    "split": "test",
+    "ridge_wape": 0.547740907819686,
+    "model_wape": 0.5529801866750261,
+    "bias": 0.051895356238672675,
+    "weekly_sd_pp": 1.2823535157708406
+  },
+  {
+    "world": "tight",
+    "split": "validation",
+    "ridge_wape": 0.5121234886524669,
+    "model_wape": 0.5149946102477881,
+    "bias": -0.20252988816965717,
+    "weekly_sd_pp": 0.3943882486700036
+  },
+  {
+    "world": "tight",
+    "split": "test",
+    "ridge_wape": 0.5248721671637937,
+    "model_wape": 0.537256346880718,
+    "bias": -0.10825228788808113,
+    "weekly_sd_pp": 0.8486271626049046
+  },
+  {
+    "world": "delay",
+    "split": "validation",
+    "ridge_wape": 0.5018461237973607,
+    "model_wape": 0.5036221536091222,
+    "bias": -0.06392271762373367,
+    "weekly_sd_pp": 0.8269842548203699
+  },
+  {
+    "world": "delay",
+    "split": "test",
+    "ridge_wape": 0.5370552499005092,
+    "model_wape": 0.5435966834788429,
+    "bias": 0.007089692417563058,
+    "weekly_sd_pp": 1.2500583741235312
+  },
+  {
+    "world": "no_switch",
+    "split": "validation",
+    "ridge_wape": 0.500997704780195,
+    "model_wape": 0.5017522778061672,
+    "bias": -0.05009669595959696,
+    "weekly_sd_pp": 0.8518523229865569
+  },
+  {
+    "world": "no_switch",
+    "split": "test",
+    "ridge_wape": 0.5382002919657359,
+    "model_wape": 0.5436870635635266,
+    "bias": 0.022304600510191907,
+    "weekly_sd_pp": 1.3245837940184249
+  },
+  {
+    "world": "high_switch",
+    "split": "validation",
+    "ridge_wape": 0.5018340098335835,
+    "model_wape": 0.5028075708138822,
+    "bias": -0.040812228689901676,
+    "weekly_sd_pp": 0.8604414233014753
+  },
+  {
+    "world": "high_switch",
+    "split": "test",
+    "ridge_wape": 0.5389799164497969,
+    "model_wape": 0.5447864884789594,
+    "bias": 0.027623779460917482,
+    "weekly_sd_pp": 1.324037340980188
+  }
+]
