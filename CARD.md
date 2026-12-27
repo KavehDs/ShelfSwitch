@@ -89,7 +89,7 @@ Use Python 3.14 in a clean environment. Generate the files locally. Run from the
 
 ```sh
 python -m pip install -r requirements.txt
-python -m unittest test_shelf
+python -m unittest test_shelf test_evidence
 python generate.py
 python audit.py
 python forecast.py
